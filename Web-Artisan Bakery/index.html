@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#6B3026">
+    <title>Artisan Bakery &amp; Designer Cake Shop</title>
+    <meta name="description" content="Artisan Bakery and designer cake shop. Sourdough, croissants, custom cakes, cookies, desserts and Indian fusion sweets.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bar">Free delivery on orders above ₹999 · Festive hampers now open for booking</div>
+
+    <header class="nav" id="hd">
+        <a class="logo" href="#home">Artisan Bakery</a>
+
+        <nav aria-label="Main" id="mn">
+            <a href="#home">Home</a>
+            <a href="#shop/Artisan Bakery">Artisan Bakery</a>
+            <a href="#shop/Cakes">Designer Cakes</a>
+            <a href="#custom">Custom Cakes</a>
+            <a href="#track">Track Order</a>
+        </nav>
+
+        <a class="ib" href="#wishlist" aria-label="Wishlist">♡ <span id="wc">0</span></a>
+        <a class="ib" href="#cart" aria-label="Cart">Cart <span id="cc">0</span></a>
+        <a class="ib" id="acc" href="#login">Login</a>
+
+        <button class="menu" id="mt" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mn">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer>
+        <div class="fg">
+            <div>
+                <strong style="font-family:'Playfair Display',serif;font-size:22px">Artisan Bakery</strong>
+                <p>Artisan Bakery &amp; Designer Cake Shop</p>
+                <p>Baked with Love. Made for Every Celebration.</p>
+            </div>
+
+            <div>
+                <h4>Visit us</h4>
+                <address>
+                    Artisan Bakery<br>
+                    At Uni Mall of Lovely Professional University<br>
+                    Phagwara, Punjab 144411<br>
+                    India
+                </address>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p>Phone: <a href="tel:+919892726251">+91 98927 26251</a></p>
+
+            </div>
+
+            <div>
+                <h4>Quick links</h4>
+                <p>
+                    <a href="#shop">Shop</a><br>
+                    <a href="#custom">Custom Cakes</a><br>
+                    <a href="#track">Track Order</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="copy">© 2026 Artisan Bakery. All rights reserved.</div>
+    </footer>
+
+    <div id="toast" role="status"></div>
+
+    <script src="auth.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
